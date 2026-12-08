@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.05,
+ "min_same_top_pct": 90,
+ "max_vi_drop_pts": 5,
+ "why": "Trợ lý Vận hành cần trả lời chính xác biển số, trọng lượng và trạng thái đơn hàng nên giữ mean KLD <= 0.05, trùng token đầu >= 90% và điểm tiếng Việt không tụt quá 5 điểm % (tối đa ~1-2 câu trên 30 task) so với bản 16-bit."
 }
